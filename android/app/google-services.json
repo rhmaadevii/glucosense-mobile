@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031034641438",
+    "project_id": "uas-mlprak",
+    "storage_bucket": "uas-mlprak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031034641438:android:0180ceaa5aa6b97601e20f",
+        "android_client_info": {
+          "package_name": "com.mlprak.uasml"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoSNBcQF7zY1kUbbpJmSsoNqBhElPuu-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
